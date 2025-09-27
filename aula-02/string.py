@@ -18,3 +18,10 @@ print(string.lower())
 str1 = "   remover espaços   "
 print(str1)
 print(str1.strip())
+
+# fatiando strings
+texto = "Programação"
+print(texto[0:7])
+print(texto[:7])
+print(texto[4:])
+print(texto[-3:])
