@@ -7,7 +7,7 @@ def verificar_nota():
     if nota_texto.replace(".", "", 1).isdigit():
         nota = float(nota_texto)
 
-        # 🌟 Novas condições de resultado
+        # Novas condições de resultado
         if nota == 10:
             resultado = "Parabéns, nota máxima!"
         elif 9 <= nota <= 9.9:
